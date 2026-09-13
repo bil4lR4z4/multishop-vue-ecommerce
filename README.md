@@ -1,5 +1,34 @@
-# Vue 3 + Vite
+# Multishop Vue Ecommerce
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A modern multivendor ecommerce frontend built using Vue.js. This project is designed with a clean and scalable component-based architecture, providing a smooth shopping experience.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## 🚀 Features
+
+- 🛍️ Multivendor product system
+- 🛒 Add to cart functionality (Session-based)
+- 🎟️ Coupon system with automatic discount calculation
+- ⚡ Fast and responsive UI
+- 🧩 Clean and reusable Vue components
+- 📱 Fully responsive design using Bootstrap
+
+## 📄 Pages Included
+
+- Home
+- Shop
+- Product Details
+- Cart
+- Checkout
+- Contact
+
+## 🛠️ Technologies Used
+
+- Vue.js
+- Bootstrap
+- Swiper.js
+- Vue Router
+
+## 📦 Installation
+
+```bash
+npm install
+npm run dev
